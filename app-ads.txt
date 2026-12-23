@@ -1,0 +1,3 @@
+# app-ads.txt for Last Shelter (com.lastshelter.defense)
+# Contact: a.sayfaev@mail.ru
+# Add authorized seller lines provided by Yandex Easy Monetization (RSYA) below once approved.
